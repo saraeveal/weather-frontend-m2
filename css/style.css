@@ -1,0 +1,53 @@
+/* Colores base del tema */
+:root {
+  --bg-start: #0f172a;
+  --bg-mid: #1d4ed8;
+  --bg-end: #38bdf8;
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --text-dark: #0f172a;
+}
+
+/* Fondo general de la app */
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(180deg, var(--bg-start), var(--bg-mid) 45%, var(--bg-end));
+  color: #fff;
+}
+
+/* Navbar con efecto vidrio */
+header .navbar {
+  background: rgba(15, 23, 42, 0.72) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Bloque principal del home y detalle */
+.city-hero {
+  padding: 1.25rem 1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+/* Cards del index y detalle */
+#cards-container .card,
+#pronostico-semanal .card {
+  background: var(--card-bg);
+  color: var(--text-dark);
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#cards-container .card:hover,
+#pronostico-semanal .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos y texto claro sobre el fondo oscuro */
+section > h1,
+section > h2,
+.lead {
+  color: #fff;
+}
