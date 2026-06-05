@@ -30,6 +30,26 @@ header .navbar {
   backdrop-filter: blur(8px);
 }
 
+.hero-kanto {
+  min-height: 280px;
+  border-radius: 1rem;
+  background-image: url("https://static.wikia.nocookie.net/espokemon/images/f/f2/Mapa_de_Kanto_en_la_primera_generaci%C3%B3n.jpg/revision/latest?cb=20080820154246");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  width: 100%;
+  padding: 2rem 1rem;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(2px);
+  color: #fff;
+}
+
 /* Cards del index y detalle */
 #cards-container .card,
 #pronostico-semanal .card {
